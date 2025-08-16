@@ -1,0 +1,81 @@
+body {
+  height: 100vh;
+  background-color: #8f5a3c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: poppins;
+}
+
+#calculator {
+  width: 400px;
+  height: 625px;
+  padding: 35px 15px 30px 15px;
+  background-color: #1f1f1f;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#display {
+  width: 325px;
+  height: 80px;
+  background-color: #4b4b4b;
+  color: #ffffff;
+  font-size: 36px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: inset 0 -2px 5px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+button {
+  width: 75px;
+  height: 75px;
+  border-radius: 75px;
+  background-color: #3b3b3b;
+  color: white;
+  font-weight: bold;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e08547;
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+.opbutton {
+  background-color: #e08547;
+  color: white;
+}
+
+.opbutton:hover {
+  background-color: #3b3b3b;
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+.opbutton:active {
+  background-color: #4b4b4b;
+  transform: scale(1);
+}
+
+button:active {
+  background-color: #8f5a3c;
+  transform: scale(1);
+}
